@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Lab7_FE/static/css/main.9c08f07f.css",
+    "main.js": "/Lab7_FE/static/js/main.193ed204.js",
+    "index.html": "/Lab7_FE/index.html",
+    "main.9c08f07f.css.map": "/Lab7_FE/static/css/main.9c08f07f.css.map",
+    "main.193ed204.js.map": "/Lab7_FE/static/js/main.193ed204.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9c08f07f.css",
+    "static/js/main.193ed204.js"
+  ]
+}
